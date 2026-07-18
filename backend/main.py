@@ -7,6 +7,8 @@ import os
 
 from recommend import generate_recommendation
 
+import utils.transport
+import utils.session
 app = FastAPI(title="MedMatch AI API", version="1.0.0")
 
 # Allow the React frontend (Vite default port) to call this API.
